@@ -2,6 +2,12 @@
 
 A static, full-screen agenda for the HELIOTECH and Orbital Flight Symposium. Each event day has separate morning and afternoon pages, plus a `posters.html` board listing every poster.
 
+This site developed by [Alex Young](https://github.com/calexyoung) (NASA).
+
+# Website 
+
+Hosted on github pages at this url [https://nasa-hesto.github.io/2026_heliotech_schedule/](https://nasa-hesto.github.io/2026_heliotech_schedule/)
+
 ## To run from a laptop 
 
 ```bash
