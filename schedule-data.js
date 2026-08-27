@@ -15,7 +15,7 @@ window.HELIOTECH_SCHEDULE = {
             "start": "8:00",
             "end": "",
             "session": "General",
-            "title": "On-site registration starts",
+            "title": "On-site Registration Starts",
             "speaker": "",
             "institution": "",
             "kind": "session"
@@ -26,7 +26,7 @@ window.HELIOTECH_SCHEDULE = {
             "session": "General",
             "title": "Welcome and Meeting Logistics",
             "speaker": "Steve Arnold",
-            "institution": "JHU APL",
+            "institution": "JHU Applied Physics Laboratory",
             "kind": "session"
           },
           {
@@ -51,7 +51,7 @@ window.HELIOTECH_SCHEDULE = {
             "start": "9:45",
             "end": "10:15",
             "session": "Heliophysics on the Moon and Mars",
-            "title": "INVITED - ESCAPADE: Lessons learned from a low-cost helio mission to Mars",
+            "title": "INVITED - ESCAPADE: Lessons Learned from a Low-cost Helio Mission to Mars",
             "speaker": "Rob Lillis",
             "institution": "Space Sciences Laboratory, UC Berkeley",
             "kind": "session"
@@ -170,7 +170,7 @@ window.HELIOTECH_SCHEDULE = {
             "start": "14:45",
             "end": "15:00",
             "session": "Platform Technologies, Mission Design, and Autonomy",
-            "title": "Updates from GTOSat: progress and challenges for smallsat rideshares to GTO",
+            "title": "Updates from GTOSat: Progress and Challenges for Smallsat Rideshares to GTO",
             "speaker": "Lauren Blum",
             "institution": "University of Colorado Boulder",
             "kind": "session"
@@ -261,7 +261,7 @@ window.HELIOTECH_SCHEDULE = {
             "start": "8:30",
             "end": "",
             "session": "General",
-            "title": "On-site registration starts",
+            "title": "On-site Registration Starts",
             "speaker": "",
             "institution": "",
             "kind": "session"
@@ -398,7 +398,7 @@ window.HELIOTECH_SCHEDULE = {
             "start": "13:30",
             "end": "13:45",
             "session": "Next Generation Solar Science Instruments and Missions",
-            "title": "Overview of plasma-based processes for the passivation of broadband Aluminum mirror coatings",
+            "title": "Overview of Plasma-based Processes for the Passivation of Broadband Aluminum Mirror Coatings",
             "speaker": "David R. Boris",
             "institution": "U.S. Naval Research Laboratory",
             "kind": "session"
@@ -443,7 +443,7 @@ window.HELIOTECH_SCHEDULE = {
             "start": "14:45",
             "end": "15:00",
             "session": "Space Weather Monitoring and Space Debris",
-            "title": "Updates on the NASA SunRISE mission",
+            "title": "Updates on the NASA SunRISE Mission",
             "speaker": "Susan Lepri",
             "institution": "University of Michigan",
             "kind": "session"
@@ -461,7 +461,7 @@ window.HELIOTECH_SCHEDULE = {
             "start": "15:15",
             "end": "15:30",
             "session": "Space Weather Monitoring and Space Debris",
-            "title": "The 3D-ICoN (Ion and Cold Neutral) wide field-of-view, plasma and neutral particle imager",
+            "title": "3D-ICoN (Ion and Cold Neutral) Wide Field-of-View, Plasma, and Neutral Particle Imager",
             "speaker": "Dhiren Kataria",
             "institution": "Southwest Research Institute",
             "kind": "session"
@@ -497,7 +497,7 @@ window.HELIOTECH_SCHEDULE = {
             "start": "16:15",
             "end": "16:30",
             "session": "Space Weather Monitoring and Space Debris",
-            "title": "Space Debris Detection and Characterization using an in-situ Lidar Sensor Platform",
+            "title": "Space Debris Detection and Characterization using an In-situ Lidar Sensor Platform",
             "speaker": "John McVey",
             "institution": "The Aerospace Corporation",
             "kind": "session"
@@ -506,7 +506,7 @@ window.HELIOTECH_SCHEDULE = {
             "start": "16:30",
             "end": "16:45",
             "session": "Space Weather Monitoring and Space Debris",
-            "title": "HEPSTER: The High Energy Proton SSD Telescope and chErenkov Radiator to fill a critical Space Weather measurement gap",
+            "title": "HEPSTER: High Energy Proton SSD Telescope and chErenkov Radiator to Fill a Critical Space Weather Measurement Gap",
             "speaker": "Ashley Greeley",
             "institution": "NASA Goddard",
             "kind": "session"
@@ -515,7 +515,7 @@ window.HELIOTECH_SCHEDULE = {
             "start": "16:45",
             "end": "17:00",
             "session": "Space Weather Monitoring and Space Debris",
-            "title": "Lightsheet Anomaly Resolution and Debris Observation (LARADO) Observation Preliminary Results.",
+            "title": "Lightsheet Anomaly Resolution and Debris Observation (LARADO) Observation Preliminary Results",
             "speaker": "Andrew Nicholas",
             "institution": "Naval Research Laboratory",
             "kind": "session"
@@ -543,7 +543,7 @@ window.HELIOTECH_SCHEDULE = {
             "start": "8:30",
             "end": "",
             "session": "General",
-            "title": "On-site registration starts",
+            "title": "On-site Registration Starts",
             "speaker": "",
             "institution": "",
             "kind": "session"
@@ -617,7 +617,7 @@ window.HELIOTECH_SCHEDULE = {
             "start": "14:15",
             "end": "14:45",
             "session": "General",
-            "title": "CLPS Program Overview",
+            "title": "Commercial Lunar Payload Services (CLPS) Program Overview",
             "speaker": "Brent Garry",
             "institution": "NASA Goddard",
             "kind": "session"
@@ -663,7 +663,7 @@ window.HELIOTECH_SCHEDULE = {
             "start": "8:30",
             "end": "",
             "session": "General",
-            "title": "On-site registration starts",
+            "title": "On-site Registration Starts",
             "speaker": "",
             "institution": "",
             "kind": "session"
@@ -881,7 +881,7 @@ window.HELIOTECH_SCHEDULE = {
             "start": "16:00",
             "end": "16:15",
             "session": "Magnetospheric Dynamics and Geospace Missions and Technologies",
-            "title": "X-ray Imaging of Energetic Electron Precipitation: first results from the AEPEX Mission",
+            "title": "X-ray Imaging of Energetic Electron Precipitation: First Results from the AEPEX Mission",
             "speaker": "Wyatt Spies",
             "institution": "University of Colorado Boulder",
             "kind": "session"
@@ -908,7 +908,7 @@ window.HELIOTECH_SCHEDULE = {
             "start": "16:45",
             "end": "17:00",
             "session": "Magnetospheric Dynamics and Geospace Missions and Technologies",
-            "title": "LOBSTR, a small mission ready for big radiation science",
+            "title": "LabOratory for the Behavior of the SloT Region (LOBSTR): A Small Mission Ready for Big Radiation Science",
             "speaker": "Rachael Filwett",
             "institution": "Montana State University",
             "kind": "session"
@@ -936,7 +936,7 @@ window.HELIOTECH_SCHEDULE = {
             "start": "8:30",
             "end": "",
             "session": "General",
-            "title": "On-site registration starts",
+            "title": "On-site Registration Starts",
             "speaker": "",
             "institution": "",
             "kind": "session"
@@ -981,7 +981,7 @@ window.HELIOTECH_SCHEDULE = {
             "start": "10:00",
             "end": "10:15",
             "session": "Magnetospheric Dynamics and Geospace Missions and Technologies",
-            "title": "The Narrow angle Energetic Neutral Atom (NENA) camera",
+            "title": "Narrow angle Energetic Neutral Atom (NENA) Camera",
             "speaker": "Matina Gkioulidou",
             "institution": "JHU Applied Physics Laboratory",
             "kind": "session"
@@ -1017,7 +1017,7 @@ window.HELIOTECH_SCHEDULE = {
             "start": "11:00",
             "end": "11:15",
             "session": "Advanced Electromagnetic Field Sensors and Magnetometers",
-            "title": "Low SWaP Fixed Bias Langmuir probe instrument for LEO constellations and integrated EUV flux monitoring",
+            "title": "Low SWaP Fixed Bias Langmuir Probe Instrument for LEO Constellations and Integrated EUV Flux Monitoring",
             "speaker": "Aroh Barjatya",
             "institution": "Embry-Riddle Aeronautical University",
             "kind": "session"
@@ -1100,7 +1100,7 @@ window.HELIOTECH_SCHEDULE = {
             "start": "14:30",
             "end": "14:45",
             "session": "Solar Coronal Imaging and Heliospheric Science",
-            "title": "MiniCOR: Developing a miniature coronagraph for LEO operations",
+            "title": "MiniCOR: Developing a Miniature Coronagraph for LEO Operations",
             "speaker": "Angelos Vourlidas",
             "institution": "JHU Applied Physics Laboratory",
             "kind": "session"
@@ -1158,7 +1158,7 @@ window.HELIOTECH_SCHEDULE = {
     {
       "number": 1,
       "author": "Justin Lee (The Aerospace Corporation)",
-      "title": "The miniaturized charging mitigation shell instrument for space plasma sensors"
+      "title": "The Miniaturized Charging Mitigation Shell Instrument for Space Plasma Sensors"
     },
     {
       "number": 2,
@@ -1168,17 +1168,17 @@ window.HELIOTECH_SCHEDULE = {
     {
       "number": 3,
       "author": "Robert Clayton (Embry-Riddle Aeronautical University)",
-      "title": "Low SWaP Sweeping Langmuir probe for orbital and sub-orbital platforms mitigating spacecraft charging"
+      "title": "Low SWaP Sweeping Langmuir Probe for Orbital and Sub-orbital Platforms Mitigating Spacecraft Charging"
     },
     {
       "number": 4,
       "author": "Jessica Mondoskin (University of Iowa)",
-      "title": "First look at ICI-5bis sounding rocket triaxial fluxgate magnetometer data"
+      "title": "First Look at ICI-5bis Sounding Rocket Triaxial Fluxgate Magnetometer Data"
     },
     {
       "number": 5,
       "author": "Quetzal Larrick (University of Alaska Fairbanks)",
-      "title": "First flight and design of AMPPS (Additively Manufactured Plastic Plasma Spectrometer)"
+      "title": "First flight and Design of AMPPS (Additively Manufactured Plastic Plasma Spectrometer)"
     },
     {
       "number": 6,
@@ -1188,7 +1188,7 @@ window.HELIOTECH_SCHEDULE = {
     {
       "number": 7,
       "author": "Dhirendra Kataria (Southwest Research Institute)",
-      "title": "Progress towards enabling enhanced capabilities of 3D-CATS (3D-Cylindrical and Tiny Spectrometer)"
+      "title": "Progress Towards Enabling Enhanced Capabilities of 3D-CATS (3D-Cylindrical and Tiny Spectrometer)"
     },
     {
       "number": 8,
@@ -1198,7 +1198,7 @@ window.HELIOTECH_SCHEDULE = {
     {
       "number": 9,
       "author": "Laurel ONeill (Penn State University)",
-      "title": "Soft X-ray Hybrid CMOS Detectors: An Option for solar observation"
+      "title": "Soft X-ray Hybrid CMOS Detectors: An Option for Solar Observation"
     },
     {
       "number": 10,
@@ -1208,7 +1208,7 @@ window.HELIOTECH_SCHEDULE = {
     {
       "number": 11,
       "author": "Robert Michell (NASA Goddard)",
-      "title": "Rocket flight results from the APES-360 and CHIMPS prototype electron spectrometers"
+      "title": "Rocket Flight Results from the APES-360 and CHIMPS Prototype Electron Spectrometers"
     },
     {
       "number": 12,
@@ -1238,7 +1238,7 @@ window.HELIOTECH_SCHEDULE = {
     {
       "number": 17,
       "author": "Kevin Bokelmann (JHU Applied Physics Laboratory)",
-      "title": "CubeSat Constellation Management using Differential Drag Maneuvers"
+      "title": "CubeSat Constellation Management Using Differential Drag Maneuvers"
     },
     {
       "number": 18,
@@ -1248,12 +1248,12 @@ window.HELIOTECH_SCHEDULE = {
     {
       "number": 19,
       "author": "Marilia Samara (NASA Goddard)",
-      "title": "Dione: Constellation Pathfinder for near Earth space weather"
+      "title": "Dione: Constellation Pathfinder for Near Earth Space Weather"
     },
     {
       "number": 20,
       "author": "Matthew Blandin (University of Alaska Fairbanks)",
-      "title": "Determining Regions of Alfvénic Activity on the TRACERS Twin Satellites utilizing Fourier-based Spectral Analysis of MAGIC and EFI data"
+      "title": "Determining Regions of Alfvénic Activity on the TRACERS Twin Satellites Utilizing Fourier-based Spectral Analysis of MAGIC and EFI Data"
     },
     {
       "number": 21,
@@ -1263,7 +1263,7 @@ window.HELIOTECH_SCHEDULE = {
     {
       "number": 22,
       "author": "Sidharth Misra (NASA-JPL, CalTech)",
-      "title": "Instrument Performance, Calibration, and Validation of the Microwave Electrojet Magnetogram Instrument for the EZIE mission: 1.25 years"
+      "title": "Instrument Performance, Calibration, and Validation of the Microwave Electrojet Magnetogram Instrument for the EZIE Mission: 1.25 Years"
     },
     {
       "number": 23,
@@ -1292,7 +1292,7 @@ window.HELIOTECH_SCHEDULE = {
     },
     {
       "number": 28,
-      "author": "Buket Atalay1, Arda Çetinkaya2 1: Goztepe Ihsan Kursunoglu Anatolian High School, 2: TED Darıca College Anatolian High School",
+      "author": "Buket Atalay (Goztepe Ihsan Kursunoglu Anatolian High School)",
       "title": "Plastic Scintillator System for Cosmic Radiation Detection"
     },
     {
@@ -1302,7 +1302,7 @@ window.HELIOTECH_SCHEDULE = {
     },
     {
       "number": 30,
-      "author": "Jan Egedal ",
+      "author": "Jan Egedal (University of Wisconsin-Madison)",
       "title": "The Kinetic Regime of Magnetic Reconnection, Explored through Theory, Simulations and Experiments"
     },
     {
@@ -1317,7 +1317,7 @@ window.HELIOTECH_SCHEDULE = {
     },
     {
       "number": 33,
-      "author": "Konstantinos Kalogerakis (Center for Geospace Studies, SRI International, Menlo Park, CA 94025, USA)",
+      "author": "Konstantinos Kalogerakis (SRI International)",
       "title": "Deciphering the Nightglow: The Synergy of Atmospheric Observations, Modeling Calculations, and Laboratory Experiments"
     },
     {
@@ -1332,12 +1332,12 @@ window.HELIOTECH_SCHEDULE = {
     },
     {
       "number": 36,
-      "author": "M. Moses (Univ of Alaska Fairbanks)",
+      "author": "Magdalina Moses (University of Alaska Fairbanks)",
       "title": "Total Solar Eclipse in 2033 over Alaska"
     },
     {
       "number": 37,
-      "author": "Mark Conde (Univ of Alaska Fairbanks)",
+      "author": "Mark Conde (University of Alaska Fairbanks)",
       "title": "Uninterrupted 24x7 Real-Time Monitoring of Thermospheric Weather Using Stratospheric Balloons"
     }
   ]
